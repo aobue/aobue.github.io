@@ -14,7 +14,7 @@ Jonathan Russell, Director of Housing and Homelessness for Alameda County, uses 
 
 Russell's argument raises two questions. First, how precisely can we measure the decrease? Second, how much of it can we attribute to the spending?
 
-The PIT count is disliked by homelessness professionals because it's infrequent and poorly standardized. But its inadequacies don't stop policy-makers from citing it when convenient — as Russell does here. Between 2022 and 2024, Alameda County's count went from 9,747 to 9,450: a 3% change. How much confidence should we place in that figure? Hundreds of volunteers fan out early in the morning across the county. Someone is bound to be away from his usual spot when the count happens. And the county [changed how it counted unsheltered people](https://homelessness.acgov.org/homelessness-assets/docs/infographic/Alameda%20County%202024%20PIT%20Homelessness%20Report%20-%20FINAL%20.pdf#page=57) between 2022 and 2024, moving from an attempt to cover the entire county to geographic sampling and enumeration.
+The PIT count is disliked by homelessness professionals because it's infrequent and poorly standardized. But its inadequacies don't stop policy-makers from citing it when convenient — as Russell does here. Between 2022 and 2024, Alameda County's count went from 9,747 to 9,450: a 3% change. How much confidence should we place in that figure? Hundreds of volunteers fan out early in the morning across the county. Someone is bound to be away from his usual spot when the count happens.
 
 ## Is the decrease statistically significant?
 
