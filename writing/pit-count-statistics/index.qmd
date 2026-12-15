@@ -135,7 +135,11 @@ $$
 \end{array}
 $$
 
-The approximate $p$-value crosses 0.05 when $\sigma_\lambda$ reaches about 43.4 people per year. That’s a sensitivity threshold under our assumptions. It tells us nothing about how many people were missed. Missing the same number in both years would leave the difference unchanged. Missing 297 more in 2024 than in 2022 would erase the decline.
+The approximate $p$-value crosses 0.05 when $\sigma_\lambda$ reaches about 43.4 people per year.
+
+Is that much extra variation plausible? It’s less than half a percent of the count. The county weights observations from sampled areas and estimates how many people sleep in each vehicle and makeshift shelter. Of course it’s plausible.
+
+That’s a sensitivity threshold under our assumptions. It tells us nothing about how many people were missed. Missing the same number in both years would leave the difference unchanged. Missing 297 more in 2024 than in 2022 would erase the decline.
 
 ## Causation is weak
 
