@@ -187,6 +187,18 @@ pre code {
 
 /* Tables in blog posts */
 .table {
+  --bs-table-bg: transparent;
+  --bs-table-color: #e0e0e0;
+  background-color: transparent;
+  color: #e0e0e0;
+}
+
+.page-columns .column-page table {
+  background-color: transparent;
+}
+
+.table > :not(caption) > * > * {
+  background-color: transparent;
   color: #e0e0e0;
 }
 
